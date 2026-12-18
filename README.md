@@ -43,6 +43,9 @@
   <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Hyperscale&theme=tokyonight" alt="Wakatime Stats" />
 </p>
 
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
 ---
 
 ### 💰 Support Me
